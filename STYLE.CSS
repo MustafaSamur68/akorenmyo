@@ -1,0 +1,107 @@
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+body { background-color: #dcdcdc; padding: 20px 0; }
+
+.site-cerceve {
+    width: 1000px;
+    margin: 0 auto;
+    background-color: white;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    border-top: 5px solid #004d61;
+}
+
+header { display: flex; align-items: center; padding: 20px; border-bottom: 1px solid #eee; }
+.logo { height: 80px; margin-right: 20px; }
+.baslik h1 { color:black; font-size: 26px; }
+.baslik h3 { color: #777; font-size: 16px; font-weight: normal; }
+
+.ana-menu { background-color: gray; height: 50px; }
+.ana-menu ul { list-style: none; display: flex; padding-left: 20px; }
+.ana-menu li { position: relative;  }
+
+.ana-menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.ana-menu a:hover { background-color: #003340; }
+
+.alt-menu {
+    
+display: block !important;
+visibility: hidden;
+opacity: 0;
+position: absolute;
+top: 120%;
+left: 0;
+width: 220px;
+background-color: rgb(160, 160, 160);
+box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+border-top: 3px solid #d35400;
+z-index: 1000;
+transition: all 0.4s ease-in-out;
+}
+
+.alt-menu a {
+display: block;
+padding: 12px 15px;
+color: #2c3e50;
+text-decoration: none;
+border-bottom: 1px solid #eee;
+transition: 0.2s;
+
+}
+
+.alt-menu a:hover {
+    background-color: #f1f1f1;
+    color: #d35400; 
+    padding-left: 20px; 
+}
+
+.acilir-menu:hover .alt-menu {
+    visibility: visible;
+    opacity: 1;
+    top: 100%;
+}
+
+.hakkinda-ozel { padding: 40px; text-align: center; }
+.hakkinda-ozel h2 { color: #004d61; font-size: 28px; margin-bottom: 10px; }
+.cizgi { width: 100px; height: 3px; background: #d35400; border: none; margin: 0 auto 20px auto; }
+.hakkinda-ozel p { 
+    color: #555; line-height: 1.8; margin-bottom: 20px; max-width: 800px; margin-left: auto; margin-right: auto; 
+}
+
+.istatistikler { display: flex; justify-content: center; gap: 50px; margin-top: 30px; }
+.veri { text-align: center; color: #004d61; }
+.veri i { font-size: 30px; margin-bottom: 10px; color: #d35400; }
+.veri span { display: block; font-weight: bold; }
+
+footer { background: #333; color: #aaa; text-align: center; padding: 20px; font-size: 13px; }
+
+
+
+.geri-buton {
+    display: inline-block;
+    background-color: #d35400; 
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-bottom: 20px; 
+    transition: 0.3s;
+}
+
+.geri-buton:hover {
+    background-color: #004d61;
+    color: #fff;
+}
+
+.geri-buton i {
+    margin-right: 5px; 
+}

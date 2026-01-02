@@ -1,0 +1,27 @@
+.slider-alani {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+    position: relative;
+    border-bottom: 5px solid #d35400;
+}
+
+.slider {
+    display: flex;
+    width: 400%;
+    animation: kaydir 16s infinite;
+}
+
+.slider img {
+    width: 25%;
+    height: 400px;
+    object-fit: cover;
+}
+
+@keyframes kaydir {
+    0%, 20% { margin-left: 0; }
+    25%, 45% { margin-left: -100%; }
+    50%, 70% { margin-left: -200%; }
+    75%, 95% { margin-left: -300%; }
+    100% { margin-left: 0; }
+}
